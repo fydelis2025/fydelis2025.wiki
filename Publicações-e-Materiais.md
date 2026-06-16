@@ -30,4 +30,19 @@ Publico regularmente conteúdos técnicos na plataforma da **FydelisTech**, abor
 
 ---
 
+<h2>📚 Publicações Oficiais</h2>
+<ul>
+  <li>
+    <strong>Segurança ofensiva e avaliação de sistemas com Kali Linux</strong><br>
+    Página oficial na Wikipédia: 
+    <a href="https://pt.wikipedia.org/wiki/Seguran%C3%A7a_ofensiva_e_avalia%C3%A7%C3%A3o_de_sistemas_com_Kali_Linux" target="_blank">
+      Acessar →
+    </a>
+  </li>
+  <li>
+    <strong>Guia Completo de Pentest com Kali Linux – Do Zero ao Avançado</strong> (2026)<br>
+    Obra de referência em segurança da informação
+  </li>
+</ul>
+
 [⬅️ Voltar à Página Inicial](Home) | [➡️ Ver Tutoriais](Guias-e-Tutoriais)
